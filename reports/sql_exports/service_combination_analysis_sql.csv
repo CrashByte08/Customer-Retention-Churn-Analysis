@@ -1,0 +1,10 @@
+"internetservice","onlinesecurity","techsupport","total_customers","churn_rate_percentage"
+"Fiber optic","No","No",1765,55.01
+"DSL","No","No",788,35.41
+"Fiber optic","No","Yes",492,29.07
+"Fiber optic","Yes","No",465,27.96
+"DSL","No","Yes",453,15.01
+"DSL","Yes","No",455,14.51
+"Fiber optic","Yes","Yes",374,14.17
+"No","No internet service","No internet service",1526,7.40
+"DSL","Yes","Yes",725,6.34
